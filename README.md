@@ -1,3 +1,10 @@
+Deployed Backend & DB
+
+**Backend**     : https://to-a-backend-fix.vercel.app/
+**Database**    : mongodb+srv://Vercel-Admin-ToA:NacRS8IRVNJ6DGW5@toa.9likqlg.mongodb.net/?retryWrites=true&w=majority
+
+
+
 step by step menjalankan sistem
 
 requirements:

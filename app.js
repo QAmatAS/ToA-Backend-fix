@@ -22,6 +22,10 @@ mongoose.connect(MONGODB_URI, {})
     .then(() => console.log('MongoDB connected...'))
     .catch(err => console.log(err));
 
+app.get('/', (req, res) => {
+     res.send('<h1>Hello, Express.js Server!</h1>');
+});
+
 // use the routes
 app.use('/Cashier', cashierRoutes);
 app.use('/Kitchen', kitchenRoutes);
